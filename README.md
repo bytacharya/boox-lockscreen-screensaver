@@ -1,4 +1,4 @@
-# Boox Lockscreen Lockscreensaver
+# Boox Lockscreen Screensaver
 
 Enables KOReader's **Sleep screen** settings on Android / Onyx Boox and renders KOReader's active screensaver configuration offscreen to `/storage/emulated/0/Pictures/cover.png`.
 
